@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:background="#2E7CB8">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/zad1"
+        android:layout_gravity="center"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Które to schronisko?"
+        android:textSize="27sp"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        />
+
+    <RadioGroup
+        android:id="@+id/radiogrupa"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        >
+        <RadioButton
+            android:id="@+id/odpA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Na Rysiance"
+            android:textColor="@color/white"
+            />
+        <RadioButton
+            android:id="@+id/odpB"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Na Wielkiej Raczy"
+            android:textColor="@color/white"
+            />
+        <RadioButton
+            android:id="@+id/odpC"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Na Wielkiej Rycerzowej"
+            android:textColor="@color/white"
+            />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/przycisk"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dalej"
+        android:layout_gravity="center"
+        />
+
+</LinearLayout>
