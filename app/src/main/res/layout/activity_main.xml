@@ -10,6 +10,7 @@
     android:background="#2E7CB8">
 
     <ImageView
+        android:id="@+id/obraz"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:src="@drawable/zad1"
@@ -17,6 +18,7 @@
         />
 
     <TextView
+        android:id="@+id/pytanie"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Które to schronisko?"
@@ -59,6 +61,14 @@
         android:layout_height="wrap_content"
         android:text="Dalej"
         android:layout_gravity="center"
+        />
+
+    <TextView
+        android:id="@+id/punkty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Punkty: 0"
+        android:textColor="@color/white"
         />
 
 </LinearLayout>
